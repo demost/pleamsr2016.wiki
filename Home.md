@@ -24,22 +24,17 @@ This paper presents an empirical study whose goal is to investigate the exceptio
 
 ### Subjects ###
 
-<lista com o nome das bibliotecas.>
+###### List of analyzed libraries [[libraries.csv](https://github.com/demost/pleamsr2016/blob/master/libraries.csv)]
 
 ### Data Analysis ###
 
-#### Exception Flow Analysis ####
+###### Exception Flow Analysis [[data-flow.xlsx](https://github.com/demost/pleamsr2016/blob/master/data-flow.xlsx)]
 
-<Tabela completa com os fluxos das bibliotecas>
-<arquivo compactado com os fluxos excepcionais das bibliotecas>
+###### Javadoc (documented uncaught runtime exception) [[javadoc.xlsx](https://github.com/demost/pleamsr2016/blob/master/javadoc.xlsx)]
 
-#### Handler Action Analysis ####
+###### Handler Action Analysis [[handler-actions.xlsx](https://github.com/demost/pleamsr2016/blob/master/handler-actions.xlsx)]
 
-<Tabela completa com os handler actions das bibliotecas>
-<arquivo compactado com os handler actions das bibliotecas>
+###### Issues Analysis [[reported-issues.txt](https://github.com/demost/pleamsr2016/blob/master/reported-issues.txt)]
 
-#### Issues Analysis ####
-
-<Arquivo com o relatório dos issues analisados>
 
 ****
