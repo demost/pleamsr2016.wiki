@@ -35,8 +35,8 @@ This paper presents an empirical study whose goal was to investigate the excepti
 ###### Handler Action Analysis [[handler-actions.xlsx](https://github.com/demost/pleamsr2016/blob/master/handler-actions.xlsx)]
 
 ###### Issues Analysis
-Raw data : [[reported-issues.txt](https://github.com/demost/pleamsr2016/blob/master/reported-issues.txt)]
-Issues Table (Descriptions and Data) : [[evidences-data.xlsx](https://github.com/demost/pleamsr2016/blob/master/evidences-data.xlsx)]
+* Raw data : [[reported-issues.txt](https://github.com/demost/pleamsr2016/blob/master/reported-issues.txt)]
+* Issues Table (Descriptions and Data) : [[evidences-data.xlsx](https://github.com/demost/pleamsr2016/blob/master/evidences-data.xlsx)]
 
 
 ****
